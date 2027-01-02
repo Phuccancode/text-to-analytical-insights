@@ -1,6 +1,6 @@
 {
   "eventType": "COMPLETE",
-  "eventTime": "2027-01-01T06:02:09.440278Z",
+  "eventTime": "2027-01-02T05:31:58.004620Z",
   "producer": "https://github.com/Phuccancode/text-to-analytical-insights",
   "schemaURL": "https://openlineage.io/spec/1-0-5/OpenLineage.json#/$defs/RunEvent",
   "job": {
@@ -43,8 +43,8 @@
       "name": "MARTS.mart_daily_revenue",
       "facets": {
         "dataQualityMetrics": {
-          "freshnessHoursLag": -16.0,
-          "anomaliesDetectedCount": 272
+          "freshnessHoursLag": -17.0,
+          "anomaliesDetectedCount": 277
         }
       }
     }
